@@ -1,0 +1,5 @@
+fastapi==0.136.0 # 主框架
+uvicorn==0.45.0  # 執行 FastAPI server
+pydantic==2.13.3 # 數據驗證和設置管理
+python-dotenv==1.2.2 # 環境變量管理
+google-genai

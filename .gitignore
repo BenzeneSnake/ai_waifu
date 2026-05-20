@@ -1,0 +1,13 @@
+# 環境變數
+.env
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+
+# 虛擬環境
+.venv/
+
+# IDE
+.vscode/
